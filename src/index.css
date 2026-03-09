@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-background-default: #1A1A1A;
+  --color-surface-default: #222222;
+  --color-surface-elevated: #2A2A2A;
+  --color-surface-overlay: #333333;
+  --color-surface-inverse: #FFFFFF;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #B3B3B3;
+  --color-text-disabled: #6B6B6B;
+  --color-text-inverse: #0E0E0E;
+  --color-primary-default: #4988C4;
+  --color-primary-hover: #0F2854;
+  --color-primary-text: #FFFFFF;
+  --color-success-default: #4CAF50;
+  --color-success-hover: #006400;
+  --color-success-text: #FFFFFF;
+  --color-error-default: #F44336;
+  --color-error-hover: #8B0000;
+  --color-error-text: #FFFFFF;
+}
+
+@layer base {
+  * {
+    font-family: "Rubik", sans-serif;
+  }
+  
+  body {
+    background-color: var(--color-background-default);
+    color: var(--color-text-primary);
+  }
+}
